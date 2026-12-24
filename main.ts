@@ -52,7 +52,7 @@ pairs.forEach((pair, index) => {
   }
 });
 
-console.log("Boost 1223 entry OK: four unique quote posts and pool pairs validated");
+console.log("Boost 1223 entry OK (boost-x-daily-20261223-2000): four unique quote posts and pool pairs validated");
 for (const [index, url] of posts.entries()) {
   console.log(`${url} quotes ${poolPosts[index]}`);
 }
